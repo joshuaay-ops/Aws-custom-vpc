@@ -24,17 +24,17 @@ flowchart LR
 | Private security group | SSH from the public security group only |
 
 ## Private route table
-![Private route table](screenshots/05-private-routes.png)
+![Private route table](screenshots/screenshot5.png)
 
 WRITE HERE: why does private traffic go to the NAT?
 
 ## EC2 instances
-![EC2 instances](screenshots/08-ec2-instances.png)
+![EC2 instances](screenshots/8ec2.png)
 
 WRITE HERE: why does only one have a public IP?
 
 ## Testing
-![Curl result](screenshots/09-curl-result.png)
+![Curl result](screenshots/9curl.png)
 
 WRITE HERE: what does this IP prove?
 
