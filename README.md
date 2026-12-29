@@ -20,8 +20,10 @@ flowchart LR
 | VPC | 10.0.0.0/16, eu-west-2 |
 | Public subnet | 10.0.1.0/24, routes to the Internet Gateway |
 | Private subnet | 10.0.2.0/24, routes to the NAT Gateway |
-| Public security group | SSH and HTTP from my IP only |
-| Private security group | SSH from the public security group only |
+| Public security group | HTTP from my IP only |
+| Bastion security group | SSH from my IP only |
+| Private security group | SSH from the bastion security group only |
+| Monitoring | CloudWatch detailed monitoring |
 
 ## Private route table
 ![Private route table](vpcscreenshots/screenshot5.png)
