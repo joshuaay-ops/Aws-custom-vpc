@@ -26,24 +26,30 @@ flowchart LR
 ## Private route table
 ![Private route table](vpcscreenshots/screenshot5.png)
 
-WRITE HERE: why does private traffic go to the NAT?
+The traffic goes from the private subnet to the NAT gateway.
 
 ## EC2 instances
 ![EC2 instances](vpcscreenshots/8ec2.png)
 
-WRITE HERE: why does only one have a public IP?
+The servers are in the same VPC the security group allows http from my ip and the public ec2 has a public ip that can be reached from the internet. The private ec2 instance doesn't have a public ip it could only be reached within the vpc.
 
 ## Testing
 ![Curl result](vpcscreenshots/9curl.png)
 
-WRITE HERE: what does this IP prove?
+As shown above this was ran in the private server, the ip returned is matched to the nat gateways elastic ip, proving the traffic went through the NAT. 
 
-## What I learned
+## Cloudwatch - Monitoring
 
-WRITE HERE: 2 or 3 things, including one that confused you
+![cloudwatch](vpcscreenshots/privateec2-cloudwatch.png)
 
-## What I'd improve
+Monitoring ec2 instances.
 
-- Build it with Terraform
-- Use more than one Availability Zone
-- Replace the bastion with SSM Session Manager
+## Key takeaways
+
+- Built a custom vpc network with a public and private subnet.
+- Configured routing for internet access, using an Internet Gateway for the public subnet and a NAT Gateway for the private one.
+- Deployed bastion host to access private ec2.
+- Enabled cloudwatch to monitor the ec2 instances - cpu utilisation and traffic flow in and out across the network.
+- When test the ssh connection it got to bastion but hung on the private server, this was due to the private instance being stopped.
+
+
