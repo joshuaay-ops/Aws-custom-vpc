@@ -1,4 +1,4 @@
-# AWS Custom VPC with Bastion Host and NAT Gateway
+# AWS Custom VPC with Bastion
 
 A custom AWS network with a public and a private subnet.
 
