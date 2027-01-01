@@ -40,6 +40,12 @@ The servers are in the same VPC the security group allows http from my ip and th
 
 As shown above this was ran in the private server, the ip returned is matched to the nat gateways elastic ip, proving the traffic went through the NAT. 
 
+## Bastion Host
+![Curl result](vpcscreenshots/bastion-login.png)
+![Curl result](vpcscreenshots/bastion-privatesg.png)
+Previously i used the public ec2 instance to reach the private instance. I decided to move ssh to a bastion, the private server only allows ssh from the bastions security group.
+10.0.1.187 is the bastions private IP, this shows I connected through it.
+
 ## Cloudwatch - Monitoring
 
 ![cloudwatch](vpcscreenshots/privateec2-cloudwatch.png)
